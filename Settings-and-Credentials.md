@@ -32,6 +32,7 @@ SETTING/Example|Valid Values and Notes
 
 
 **Detailed settings descriptions**
+
 *```WIFI MODE```*
 The bridge can broadcast a local hotspot in addition to, or instead of, connecting to your WiFi Network.  The hotspot broadcast will be the ```AP_SSID``` you defined in the Credentials.h file.  Currently, this option must be set to either 1 or 2 to communicate with your MQTT broker and Tailwind.  Option 0 is reserved for future use and potential uploading of BIN files where credentials and settings may be stored in flash memory.
 
