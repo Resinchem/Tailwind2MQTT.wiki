@@ -1,0 +1,9 @@
+![tailwind2mqtt_logo](https://user-images.githubusercontent.com/55962781/119289900-80709c00-bc19-11eb-8ef0-04480b86ff2c.jpg) 
+#### The Tailwind2MQTT bridge provides an easy-to-use interface between the Tailwind API and your home automation platform.
+
+## Note: This is still in an alpha/pre-release version
+### You should expect frequent breaking changes.  Security has not been fully implemented or testing.  Use cautiously at this point.
+
+The bridge is a simply Wemos D1 Mini (or other ESP8266-based board) that connects to your local WiFi and allows you to send and receive MQTT to your Tailwind iQ3 garage door opener. 
+
+See the other wiki pages for more information on installation, configuration, use and sample Home Assistant files.
