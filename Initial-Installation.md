@@ -8,7 +8,7 @@ Currently, the install is a very manual process.  It is expected to be simplifie
 
 You can download the Arduino IDE for free from the [Arduino Web Site](https://www.arduino.cc/en/software).  Please see the information on that site if you need help with installation or basic use.  This document assumes you have basic knowledge of using the IDE, including adding libraries, using the board manager, etc.
 #### Installation steps
-1. Download the latest package from this repository.  Unzip and copy the enter \tailwind_mqtt folder to your Arduino sketch location.
+1. Download the latest [release](https://github.com/Resinchem/Tailwind2MQTT/releases) from this repository.  Unzip and copy the enter \tailwind_mqtt folder to your Arduino sketch location.
 2. If your install does not already have the ESP8266 board support installed, install via the Arduino --> Preferences --> Additional Board Manager.  If you need assistance with this step, see the instructions on [this page](https://arduino-esp8266.readthedocs.io/en/latest/installing.html).
 3. **You must now edit the Credentials.h and Settings.h file.**  This is specific for your particular enviroment and contains info like your wifi settings, MQTT broker log in and Tailwind device IP address.  See the [Settings and Credentials](https://github.com/Resinchem/Tailwind2MQTT/wiki/Settings-and-Credentials) page for full details on each line of these files.  You can edit these files in the IDE after opening the tailwind_mqtt.ino file, or via any text editor.
 4. Assure you have installed all required libraries if they are not already installed in your environment.  The bridge requires the following libraries:
