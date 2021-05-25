@@ -13,6 +13,7 @@ After completing the initial upload via USB, it is possible to then update the b
 - Launch the Arudino IDE and open the updated .ino file you wish to upload.
 - Verify you have the right board selected
 - For the port, select the network port 'ota_host_name at *your-bridge-ip-address*' (ota_host_name is the name you defined in the Settings file)
+
 ![Arduino_OTA](https://user-images.githubusercontent.com/55962781/119407771-b6ae2a00-bcb2-11eb-98ff-38d019a197dd.jpg)
 
 
@@ -26,7 +27,7 @@ If you do not see the bridge IP address listed under network ports, see the mDNS
 - Click the Upload button in the Arduino IDE to upload your new file.  If a successful connection is made, the output window of the IDE should show Uploading..........
 - After the upload completes, the bridge will automatically reboot and execute your new code.
 
-**NOTE**: If the bridge does not beginning receiving data within the time you , it will leave the upload mode and return to the previous bridge mode.  If this happens, simply reissue the browser /otaupdate command to enter the OTA update mode again.  Since this window needs to be kept relatively short to avoid watchdog resets, it is recommended that you already have the Arduino IDE open and your code verified and ready to upload prior to putting the bridge in update mode.
+**NOTE**: If the bridge does not beginning receiving data within the time you defined in the Settings file, it will leave the upload mode and return to the previous bridge mode.  If this happens, simply reissue the browser /otaupdate command to enter the OTA update mode again.  Since this window needs to be kept relatively short to avoid watchdog resets, it is recommended that you already have the Arduino IDE open and your code verified and ready to upload prior to putting the bridge in update mode.
 
 ## Performing an OTA Reboot/Restart
 In addition to uploading code to the bridge, you can also remotely issue a reboot or restart of the bridge.  The reboot will occur within a few seconds of issuing the restart command.
