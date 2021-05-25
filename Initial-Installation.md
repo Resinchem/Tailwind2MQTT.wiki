@@ -24,7 +24,7 @@ Install any missing libraries via the Library Manager
 5. Connect your D1 Mini (or other board) to the computer via USB cable.  Assure you have selected the proper board and COM port via the tools menu.  Verify the sketch.
 6. If no errors occur, you are ready to upload the sketch to your board.  As soon as the upload completes and the board is reset, you may wish to display the serial monitor and assure successful connection to both your WiFi and MQTT broker.  The serial monitor will also show you the IP address assigned to your bridge.
 
-At this point, you can disconnect the bridge from the computer and move to any other location as long as the bridge can receive and adequate WiFi signal on the same 2.4GHz SSID as your Tailwind device.  You can power the bridge using a standard cell phone charger, or any other 5V DC power source.  Any future uploads to the code can be performed over-the-air (See [OTA Updates](https://github.com/Resinchem/Tailwind2MQTT/wiki/OTA-Updates) for more info).
+At this point, you can disconnect the bridge from the computer and move to any other location as long as the bridge can receive an adequate WiFi signal on the same 2.4GHz SSID as your Tailwind device.  You can power the bridge using a standard cell phone charger, or any other 5V DC power source.  Any future uploads to the code can be performed over-the-air (See [OTA Updates](https://github.com/Resinchem/Tailwind2MQTT/wiki/OTA-Updates) for more info).
 
 The bridge should be fully operational.  You should be able to both send and receive MQTT messages to Tailwind, using the topics you specified in the Settings file.
 
