@@ -29,6 +29,7 @@ SETTING/Example|Valid Values and Notes
 ```ota_boot_time_window = 2500;```|Time (ms) to initialize OTA on boot
 ```ota_time_window = 20000;```|Window (ms) to start an OTA update
 ```tailwind_poll = 10000;```|How often (ms) to poll Tailwind
+```ha_discovery = true;```|Enable/disable Home Assistant MQTT Discovery (v0.43 and later)
 
 
 **Detailed settings descriptions**
@@ -59,6 +60,9 @@ When the board is placed into OTA mode for uploading (see OTA updating for how t
 
 *```tailwind_poll```* (milliseconds)
 This is how often the bridge will poll the Tailwind device for any state changes.  This value should not be set to less than 1 second (1000 ms), or it will be ignored and 1000 ms will be used.  Setting this value to 5-10 seconds is probably acceptable for most cases.  It can be set to longer times, but this will result in a delay between the time that the state of the door changes and the time it is reported via MQTT.
+
+*```ha_discovery```*
+This enables or disables Home Assistant MQTT Discovery.  If enabled, all available sensors are automatically created in Home Assistant and they do not need to be defined manually via YAML.  See the Wiki topic [MQTT \ Home Assistant](https://github.com/Resinchem/Tailwind2MQTT/wiki/MQTT-%5C-Home-Assistant) for more details on the sensors that are created if this option is enabled.  Only available in releases v0.43 and later.
 
 
 
