@@ -20,6 +20,7 @@ You can download the Arduino IDE for free from the [Arduino Web Site](https://ww
 * ArduinoOTA
 * PubSubClient
 * FS.h
+* ArduinoJson.h - *release v0.43 and later*
 
 Install any missing libraries via the Library Manager
 
