@@ -15,7 +15,7 @@ TOPIC | PAYLOAD | NOTES
 ```MQTT_TOPIC_PUB/mqtt```|```connected```|Published upon boot connection to MQTT.  Generally used for troubleshooting
 ```MQTT_TOPIC_PUB/lastresult```|```OK, FAILED or INVALID```|Returns the result of the last command. OK if successful, FAILED if Tailwind web server does not return '200' or the API does not return the proper result code.  INVALID if an invalid payload was passed.
 ```MQTT_TOPIC_PUB/statuscode```|```0-7```|Returns the Tailwind API raw status code from a command
-```MQTT_TOPIC_PUB/door1/state```|```'on' or 'off'```|'on' represents and open door from an Home Assistant binary_sensor perspective and 'off' represents closed.
+```MQTT_TOPIC_PUB/door1/state```|```'on' or 'off'```|'on' represents an open door from an Home Assistant binary_sensor perspective and 'off' represents closed.
 ```MQTT_TOPIC_PUB/door2/state```|```'on' or 'off'```|'on' open, 'off' closed.
 ```MQTT_TOPIC_PUB/door3/state```|```'on' or 'off'```|'on' open, 'off' closed.
 #### Home Assistant
