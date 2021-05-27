@@ -1,6 +1,6 @@
 ## MQTT and Home Assistant
 ### MQTT
-The following is a list of the current MQTT topics and valid payloads supported by the Tailwind API and Tailwind2MQTT bridge.  The values ```MQTT_TOPIC_SUB``` and ```MQTT_TOPIC_PUB``` will be substituted with the topics you define in the settings file.  See the Settings and Credentials page for more information on defining your own MQTT topics.
+The following is a list of the current MQTT topics and valid payloads supported by the Tailwind API and Tailwind2MQTT bridge.  The values ```MQTT_TOPIC_SUB``` and ```MQTT_TOPIC_PUB``` will be substituted with the topics you define in the settings file.  See the [Settings and Credentials](https://github.com/Resinchem/Tailwind2MQTT/wiki/Settings-and-Credentials) page for more information on defining your own MQTT topics.
 
 *Command Topics* - issued TO the bridge to control Tailwind
  TOPIC | PAYLOAD | NOTES
