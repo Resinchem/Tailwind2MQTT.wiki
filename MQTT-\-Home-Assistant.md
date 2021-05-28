@@ -32,7 +32,7 @@ Entity Name|State values
 ```sensor.tailwind_last_result```|OK, FAILED or INVALID (see above)
 ```sensor.tailwind_status_code```|0-7 (see above)
 
-If you do not want all of these sensors (for example, you only have one door and don't need sensors for the other doors), you can either disable the entity in Home Assistant, or you can disable MQTT Discovery and define your own sensors via YAML.
+If you do not want all of these sensors (for example, you only have one door and don't need sensors for the other doors), you can either disable the entity in Home Assistant, or you can disable MQTT Discovery and define your own sensors via YAML.  **Note**: Binary sensors that do not have a corresponding physical door attached to Tailwind will always show a state of 'on' (open).
 
 If you wish to disable MQTT Discover *after* the sensors have already been created, just set ```ha_discovery = false;``` in the Settings.h file and upload the sketch to the bridge again.  Upon boot, the sensors will be removed from Home Assistant.  If you used these sensors in any scripts, automations or Lovelace cards, you will need to remove or update those items as well.
 
