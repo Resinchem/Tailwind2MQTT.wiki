@@ -7,7 +7,7 @@ The following is a list of the current MQTT topics and valid payloads supported 
  --------|----------|-------
  ```MQTT_TOPIC_SUB/opendoor```|1, 2 or 3|Open corresponding Tailwind door
   ```MQTT_TOPIC_SUB/closedoor```|1, 2 or 3|Close corresponding Tailwind door
-   ```MQTT_TOPIC_SUB/toogledoor```|1, 2 or 3|Toggle corresponding Tailwind door (open if closed, close if open)
+   ```MQTT_TOPIC_SUB/toggledoor```|1, 2 or 3|Toggle corresponding Tailwind door (open if closed, close if open)
 
 *State Topics* - sent FROM the bridge to MQTT broker
 TOPIC | PAYLOAD | NOTES
