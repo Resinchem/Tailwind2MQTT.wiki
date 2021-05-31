@@ -30,6 +30,8 @@ SETTING/Example|Valid Values and Notes
 ```ota_time_window = 20000;```|Window (ms) to start an OTA update
 ```tailwind_poll = 10000;```|How often (ms) to poll Tailwind
 ```ha_discovery = true;```|Enable/disable Home Assistant MQTT Discovery (v0.43 and later)
+```switch_delay_open = 5000;```|Delay switch state update until door open state change reported (ms)
+```switch_delay_close = 20000;```|Delay switch state update until door close state change reported (ms)
 
 
 **Detailed settings descriptions**
@@ -64,5 +66,10 @@ This is how often the bridge will poll the Tailwind device for any state changes
 *```ha_discovery```*
 This enables or disables Home Assistant MQTT Discovery.  If enabled, all available sensors are automatically created in Home Assistant and they do not need to be defined manually via YAML.  See the Wiki topic [MQTT \ Home Assistant](https://github.com/Resinchem/Tailwind2MQTT/wiki/MQTT-%5C-Home-Assistant) for more details on the sensors that are created if this option is enabled.  Only available in releases v0.43 and later.
 
+*```switch_delay_open```*
+Because a Home Assistant switch both issues commands and shows the current state, a delay is necessary on updating the switch state when the switch is changed and the command to open the door is issued.  This is because there is a slight delay (for me about 4-5 seconds) between issuing the command and when Tailwind actually opens the door and reports the state change.  Without this delay, when toggling the switch to 'on' to open the door, the switch will also update status.  Since the door status still is not technically open, the switch will bounce back to an off state temporarily until the door reports open and then the switch will bounce back to the 'on' state.  This delay prevents this 'bouncing'.  To determine the proper delay value for your install, measure the time it takes from when you issue the open command (either from the Tailwind app, by issuing an MQTT command, or just pushing the manual open button on your wall) and when Tailwind actually shows the door is open - or the app notifies you that 'Your Garage Door just opened'.  Take this time round up, or maybe add a second.  Enter this as the delay in milliseconds.  For example, if you measure the time and find it is about 4 seconds on average, enter a delay value of 5000 (5 seconds).  If you still experience switch bouncing when opening the door, add 1000 (1 sec) to this delay.
+
+*```switch_delay_close```*
+This is very similar to the open delay above, but the delay will be significantly longer for the close operation.  This is due to the fact that once the close command is received by Tailwind (other than from the original opener), it beeps for approximately 5 seconds as a safety warning before starting to close the door.  Then there is the time it takes the door to physically close and the door sensor to register it is completely closed and the status is updated.  So, once again, issue the closed door command (either via the Tailwind app or via MQTT - you cannot use the wall or original remote buttons in this case because those bypass the safety delay) and measure the time until the door shows a closed status (or Tailwind notifies you the door is closed).  Again, add maybe 1 second to this value and enter the delay value in milliseconds (e.g. 20 seconds = 20000).  If you still experience occasional switch bouncing in Home Assistant, increase this value by 1000 (1 second) until the bouncing ceases.
 
 
