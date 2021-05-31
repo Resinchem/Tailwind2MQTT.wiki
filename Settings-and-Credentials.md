@@ -30,8 +30,8 @@ SETTING/Example|Valid Values and Notes
 ```ota_time_window = 20000;```|Window (ms) to start an OTA update
 ```tailwind_poll = 10000;```|How often (ms) to poll Tailwind
 ```ha_discovery = true;```|Enable/disable Home Assistant MQTT Discovery (v0.43 and later)
-```switch_delay_open = 5000;```|Delay switch state update until door open state change reported (ms)
-```switch_delay_close = 20000;```|Delay switch state update until door close state change reported (ms)
+```switch_delay_open = 5000;```|Delayswitch state update until door open state change reported (ms) (v0.45 and later)
+```switch_delay_close = 20000;```|Delay switch state update until door close state change reported (ms) (v0.45 and later)
 
 
 **Detailed settings descriptions**
