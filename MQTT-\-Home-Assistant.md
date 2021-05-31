@@ -24,7 +24,7 @@ TOPIC | PAYLOAD | NOTES
 Beginning with release v0.43, if Home Assistant MQTT Discovery is enabled in your settings (```ha_discovery = true;```), the discovery process will create all available sensors in Home Assistant without the need to manually define the sensors in YAML.  Release 0.45 adds switches to control the doors (open/close).  When enabled and the bridge is rebooted, the follow entities will appear in Home Assistant:
 
 *Sensors and States*
-Entity Name|State values
+Entity_id|State values
 ---------|--------
 ```binary_sensor.tailwind_door1```|on (open) or off (closed)
 ```binary_sensor.tailwind_door2```|on (open) or off (closed)
@@ -34,7 +34,7 @@ Entity Name|State values
 ```sensor.tailwind_status_code```|0-7 (see above)
 
 *Switches and Control States*
-Entity Name|Control and State
+Entity_id|Control and State
 -----------|---------------
 ```switch.tailwind_door1```|Switch on (open), switch off (close)
 ```switch.tailwind_door2```|Switch on (open), switch off (close)
