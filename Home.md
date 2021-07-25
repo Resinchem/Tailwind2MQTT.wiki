@@ -6,4 +6,7 @@
 
 The bridge is a simply Wemos D1 Mini (or other ESP8266-based board) that connects to your local WiFi and allows you to send and receive MQTT to your Tailwind iQ3 garage door opener. 
 
+#### You must have a properly installed and running MQTT broker for the bridge to work.
+The MQTT broker can be the integrated MQTT add-on for Home Assistant or a standalone broker.  Home Assistant must be configured to talk to the broker.  Home Assistant version 2021.4 or later is recommended (the bridge may work with earlier versions, but this has not been tested).
+
 See the other wiki pages for more information on installation, configuration, use and sample Home Assistant files.
