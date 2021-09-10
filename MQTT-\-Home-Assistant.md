@@ -3,13 +3,15 @@
 The following is a list of the current MQTT topics and valid payloads supported by the Tailwind API and Tailwind2MQTT bridge.  The values ```MQTT_TOPIC_SUB``` and ```MQTT_TOPIC_PUB``` will be substituted with the topics you define in the settings file.  See the [Settings and Credentials](https://github.com/Resinchem/Tailwind2MQTT/wiki/Settings-and-Credentials) page for more information on defining your own MQTT topics.
 
 *Command Topics* - issued TO the bridge to control Tailwind
- TOPIC | PAYLOAD | NOTES
+ 
+TOPIC | PAYLOAD | NOTES
  --------|----------|-------
  ```MQTT_TOPIC_SUB/opendoor```|1, 2 or 3|Open corresponding Tailwind door
   ```MQTT_TOPIC_SUB/closedoor```|1, 2 or 3|Close corresponding Tailwind door
    ```MQTT_TOPIC_SUB/toggledoor```|1, 2 or 3|Toggle corresponding Tailwind door (open if closed, close if open)
 
 *State Topics* - sent FROM the bridge to MQTT broker
+
 TOPIC | PAYLOAD | NOTES
 -------|----------|-----
 ```MQTT_TOPIC_PUB/mqtt```|```connected```|Published upon boot connection to MQTT.  Generally used for troubleshooting
@@ -24,6 +26,7 @@ TOPIC | PAYLOAD | NOTES
 Beginning with release v0.43, if Home Assistant MQTT Discovery is enabled in your settings (```ha_discovery = true;```), the discovery process will create all available sensors in Home Assistant without the need to manually define the sensors in YAML.  Release 0.45 adds switches to control the doors (open/close).  When enabled and the bridge is rebooted, the follow entities will appear in Home Assistant:
 
 *Sensors and States*
+
 Entity_id|State values
 ---------|--------
 ```binary_sensor.tailwind_door1```|on (open) or off (closed)
@@ -34,6 +37,7 @@ Entity_id|State values
 ```sensor.tailwind_status_code```|0-7 (see above)
 
 *Switches and Control States*
+
 Entity_id|Control and State
 -----------|---------------
 ```switch.tailwind_door1```|Switch on (open), switch off (close)
