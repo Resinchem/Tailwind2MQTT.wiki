@@ -4,6 +4,7 @@ These two files (Settings.h and Credentials.h) must be updated to match your env
 
 ### Credentials.h
 This file holds your login information and other settings that are unique to your environment and that you will want to keep private.  They are generally self-explanatory, but are describe here anyway:
+
  DEFINE VALUE | DESCRIPTION
  -------------------|---------
  ```SID "your_SSID"```| The SSID of your Wifi (must be same SSID as Tailwind
