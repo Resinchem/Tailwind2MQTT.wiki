@@ -1,6 +1,6 @@
 ### Bridge Alternative
 
-The beta version of the Tailwind API also supports integration to Home Assistant via HomeKit.  Note that you do not have to actually have a HomeKit to use this integration.  You just needed to enable the integration in Home Assistant and Tailwind will be automatically discovered.  To enable this integration and add Tailwind, complete the following steps:
+The beta version of the Tailwind API also supports integration to Home Assistant via HomeKit.  Note that you do not have to actually have HomeKit to use this integration.  You just needed to enable the integration in Home Assistant and Tailwind will be automatically discovered.  To enable this integration and add Tailwind, complete the following steps:
 
 If you have removed or disabled the ```default_config:``` in your ```configuration.yaml``` then add the following line to your configuration.yaml:
 
